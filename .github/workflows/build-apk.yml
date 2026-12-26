@@ -31,9 +31,12 @@ jobs:
           # Do not persist build state from a job that receives signing secrets.
           cache-disabled: true
 
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
+
       - name: Install Android SDK 35 components
-        shell: bash
         run: |
+          yes | sdkmanager --licenses > /dev/null || true
           sdkmanager --install "platforms;android-35" "build-tools;35.0.0"
 
       - name: Run unit tests
