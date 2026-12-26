@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">AI Quota Monitor</string>
+    <string name="widget_name">AI Quota Monitor Widget</string>
+    <string name="widget_description">三平台額度、重置時間及備用額度；可調整尺寸。</string>
+</resources>
